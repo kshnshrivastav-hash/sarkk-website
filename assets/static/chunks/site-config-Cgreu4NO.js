@@ -1,0 +1,1 @@
+var e=`hello@sarkktechnologies.com`,t=`919140031106`,n=`+91 91400 31106`,r=e=>`https://wa.me/${t}?text=${encodeURIComponent(e)}`,i=(t,n)=>`mailto:${e}?subject=${encodeURIComponent(t)}&body=${encodeURIComponent(n)}`;export{r as i,n,i as r,e as t};
